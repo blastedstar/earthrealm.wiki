@@ -1,10 +1,12 @@
 On the server, we use a popular plugin called Towny. If you know how to use it, great! If not, we will instruct you below.
 
+
+
 **Creating a town**
 
 To create a town you need **55 Emeralds**.  Once you have found a place to settle, stand where you want your land to start and type:
 
-** /t new town_name_here**
+**/t new town_name_here**
 
 A mayor is the player that made the town. Mayors can toggle things such as PvP and taxes to their liking:
 
