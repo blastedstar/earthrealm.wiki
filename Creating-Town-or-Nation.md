@@ -11,7 +11,7 @@ A mayor is the player that made the town. Mayors can toggle things such as PvP a
 
 `/t toggle`
 
-Towns will be safe from raiding expect during war and only if they're part of a nation. To expand your town one chunk it will cost **3 Emeralds**:
+Towns will be safe from raiding expect during war and only if they're part of a nation. To expand your town one chunk it will cost **5 Emeralds**:
 
 `/t claim`
 
@@ -29,7 +29,7 @@ It will cost **5 Emeralds** a day to upkeep the town. You can find out when the 
 
 # **Creating a Nation**
 
-A nation is a collection of towns with one capital. The town that creates is automatically the capital (can be changed). To create a town you need **400 Emeralds**. You must be the mayor of your current town then type:
+A nation is a collection of towns with one capital. The town that creates is automatically the capital (can be changed). To create a town you need **1000 Emeralds**. You must be the mayor of your current town then type:
 
 `/n new nation_name_here`
 
