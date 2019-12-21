@@ -23,8 +23,16 @@ Any commands not mentioned here can be found [here](https://github.com/TownyAdva
 
 `/t ?`
 
+It will cost **5 Emeralds** a day to upkeep the town. You can find out when the next day starts by running this command:
+
+`/towny time`
+
 # **Creating a Nation**
 
 A nation is a collection of towns with one capital. The town that creates is automatically the capital (can be changed). To create a town you need **400 Emeralds**. You must be the mayor of your current town then type:
 
 `/n new nation_name_here`
+
+It will cost **30 Emeralds** a day to upkeep the nation. You can find out when the next day starts by running this command:
+
+`/towny time`
