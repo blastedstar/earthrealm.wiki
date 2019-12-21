@@ -1,7 +1,6 @@
 On the server, we use a popular plugin called Towny. If you know how to use it, great! If not, we will instruct you below.
 
-
-
+ 
 # **Creating a town**
 
 To create a town you need **55 Emeralds**.  Once you have found a place to settle, stand where you want your land to start and type:
@@ -22,4 +21,10 @@ To add players to your town:
 
 Any commands not mentioned here can be found [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands) or by running this command:
 
-**/t ?**
+> /t ?
+
+# **Creating a Nation**
+
+A nation is a collection of towns with one capital. The town that creates is automatically the capital (can be changed). To create a town you need **400 Emeralds**. You must be the mayor of your current town then type:
+
+> /n new nation_name_here
