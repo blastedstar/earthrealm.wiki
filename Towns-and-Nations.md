@@ -2,7 +2,7 @@ On the server, we use a popular plugin called Towny. If you know how to use it, 
 
 
 
-### **Creating a town**
+# **Creating a town**
 
 To create a town you need **55 Emeralds**.  Once you have found a place to settle, stand where you want your land to start and type:
 
