@@ -1,3 +1,0 @@
-# **How to play**
-
-Before starting, it is recommended that you join our [Discord](https://discord.gg/DnxCQU5) and go to the [server map](http://www.pixelzonemc.com/dynmap). Emeralds are used as the currency for the server. **1 Emerald = 1 Dollar and 1 Emerald Block = 9 Dollars**. The emeralds in your inventory represent your money. Use **/money** to check your balance. You get emeralds from mining emerald ore, doing your job, etc. You can deposit emeralds in your town bank which can be useful for claiming more land and keeping the town running. 
